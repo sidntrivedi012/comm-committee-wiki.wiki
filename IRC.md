@@ -57,13 +57,13 @@ Hexchat and Xchat both are open-source cross platform IRC Clients.They are a ful
 #### Setup Instructions:
 
 1. Open Hexchat and type your nickname and username.And from the networks,choose the Freenode Network.
-[[/images/st1.png |ALT TEXT]]
+![](images/st1.png)
 
 2. In the menu that pops up,type #jiit-lug in _join this channel_ bullet.
-[[/images/st2.png |ALT TEXT]]
+![](images/st2.png)
 
 3. Now,get your nick registered(this will be done only the first time you start using IRC) by typing the command `/msg NickServ REGISTER yourpassword youremail@domain.com`
-[[/images/st3.png |ALT TEXT]]
+![](images/st3.png)
 
 4. Now,you'll receive an email containing a verification command,copy and paste it in Hexchat.
 [[/images/st4.png |ALT TEXT]]
