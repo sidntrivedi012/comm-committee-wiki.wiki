@@ -26,27 +26,27 @@ One of the easiest ways to connect to the channel is through a webclient.
 2. Choose a nickname of your choice.It is a kind of short username you choose.
 3. In the channels box,type #jiit-lug.If you want to join more than one channel,separate them with commas(,).Like #jiit-lug,#ubuntu
 4. Tick the captcha and click on connect.
-![Step 1](/images/ste1.png)
+[[/images/ste1.png |ALT TEXT]]
 5. You will get connected to the channel if it allows non-registered users to join it.Else you will not.
 6. Now,to register your nickname to yourself,click on the 'Status' tab in the top left and type in the text box at the bottom of the window- `/msg NickServ REGISTER yourpassword youremail@domain.com` and hit enter key.
-![Step 2](/images/ste2.png)
+[[/images/ste2.png |ALT TEXT]]
 7. A verification email will be sent to you consisting of a command which you will have to copy on the same text box.
-![Step 3](/images/ste3.png)
+[[/images/ste3.png |ALT TEXT]]
 8. Having copied and sent the command,your nick will be verified.
-![Step 4](/images/ste4.png)
+[[/images/ste4.png |ALT TEXT]]
 9. Now,in order to get identified,you have to enter the command, `/msg NickServ identify yourpassword`.
-![Step 5](/images/ste5.png)
+[[/images/ste5.png |ALT TEXT]]
 10. That's all,you have not become a verified user of IRC.Next time when you login,After filling the Nickname and Channels field,tick mark the Authentication to Services box and enter the same username and password and then start using the IRC.You have not to enter any command now.
-![Step 6](/images/ste6.png)
+[[/images/ste6.png |ALT TEXT]]
 11. Now,you are all set to interact on our channel. :tada: :tada:
-![Step 7](/images/ste7.png)
+[[/images/ste7.png |ALT TEXT]]
 
 #### Few more:
 
 *	If you want to join any other channel than you mentioned in the login window,type `/join #(new_channelname_)` in the Status tab hit enter.You'll get into the specified channel.
-![Step 8](/images/ste8.png)
+[[/images/ste8.png |ALT TEXT]]
 *	If you want to change your nickname, type `/nick (new_nickname)`,hit enter.Your nick will get changed.
-![Step 9](/images/ste9.png)
+[[/images/ste9.png |ALT TEXT]]
 
 ## Hexchat/Xchat
 
@@ -57,26 +57,26 @@ Hexchat and Xchat both are open-source cross platform IRC Clients.They are a ful
 #### Setup Instructions:
 
 1. Open Hexchat and type your nickname and username.And from the networks,choose the Freenode Network.
-![Step 1](/images/st1.png)
+[[/images/st1.png |ALT TEXT]]
 
 2. In the menu that pops up,type #jiit-lug in _join this channel_ bullet.
-![Step 2](/images/st2.png)
+[[/images/st2.png |ALT TEXT]]
 
 3. Now,get your nick registered(this will be done only the first time you start using IRC) by typing the command `/msg NickServ REGISTER yourpassword youremail@domain.com`
-![Step 3](/images/st3.png)
+[[/images/st3.png |ALT TEXT]]
 
 4. Now,you'll receive an email containing a verification command,copy and paste it in Hexchat.
-![Step 4](/images/st4.png)
+[[/images/st4.png |ALT TEXT]]
 
 5. Now,your nick has been verified.To get yourself identified, type the command `/msg NickServ identify yourpassword`.And,your nick will be identified. :tada:
 
 #### How to join a channel?
 
 * To join a channel,type `/join #channelname` and you will be entered into that channel.
-![Step 5](/images/st5.png)
+[[/images/st5.png |ALT TEXT]]
 
 * To change your nick,type `/nick newnickname` and your nickname will get changed if the new nickname has not already been registered.
-![Step 6](/images/st6.png)
+[[/images/st6.png |ALT TEXT]]
 
 ## Bouncers like IRCCloud,Riot
 
@@ -125,3 +125,20 @@ Some other services of IRC include:
 ## Modes in IRC
 
 Modes in IRC are set by channels on their users and participants.They provide a good functionality to IRC.You can read more about the modes in IRC [here](http://docs.dal.net/docs/modes.html#2.18).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
