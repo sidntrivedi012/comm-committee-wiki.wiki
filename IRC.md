@@ -1,4 +1,4 @@
-# What is IRC?
+![](https://github.com/sidntrivedi012/comm-committee-wiki/blob/master/images/st1.png)# What is IRC?
 
 Internet Relay Chat (IRC) is an application layer protocol that facilitates communication in the form of text. The chat process works on a client/server networking model.
 
